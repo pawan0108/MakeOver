@@ -34,26 +34,26 @@
     <!-- Promo Banner End  -->
 
     <!-- Navbar Start-->
-    <nav class="w-full bg-white text-black container mx-auto">
+    <nav id="navbar" class="w-full bg-white text-black container mx-auto transition-all duration-300">
         <div class="max-w-[1140px] mx-auto flex justify-between items-center px-6 md:px-2 lg:px-6 py-3">
             <!-- Logo -->
-            <h1 class="text-2xl font-extrabold text-black-900">LoGo</span></h1>
+            <h1 class="text-2xl font-extrabold text-black">LoGo</h1>
 
             <!-- Menu for Desktop -->
-            <ul class="hidden md:flex items-center gap-6 md:gap-4 ">
-                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer">HOME</li>
-                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer">ABOUT</li>
-                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer flex items-center gap-1">
+            <ul class="hidden md:flex items-center gap-6 md:gap-4">
+                <li><a href="#" class="text-gray-400 hover:text-black font-semibold">HOME</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-black font-semibold">ABOUT</a></li>
+                <li class="text-gray-400 hover:text-black font-semibold flex items-center gap-1 cursor-pointer">
                     SALONS <span class="text-xs">▼</span>
                 </li>
-                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer flex items-center gap-1">
+                <li class="text-gray-400 hover:text-black font-semibold flex items-center gap-1 cursor-pointer">
                     SERVICES <span class="text-xs">▼</span>
                 </li>
-                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer">CONTACT US</li>
+                <li><a href="#" class="text-gray-400 hover:text-black font-semibold">CONTACT US</a></li>
             </ul>
 
             <!-- Social Icons + Get App Button -->
-            <div class="hidden md:flex items-center gap-3 ">
+            <div class="hidden md:flex items-center gap-3">
                 <div class="flex gap-2">
                     <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm hover:opacity-80">
                         <i class="fa-brands fa-instagram"></i>
@@ -69,14 +69,14 @@
             </div>
 
             <!-- Mobile Menu Button -->
-            <button id="menuBtn" class="md:hidden text-2xl text-gray-200">
+            <button id="menuBtn" class="md:hidden text-2xl text-gray-700">
                 ☰
             </button>
         </div>
 
         <!-- Mobile Menu -->
-        <div id="mobileMenu" class="hidden flex-col  items-center gap-4 text-black py-4 md:hidden">
-            <div class="flex justify-evenly">
+        <div id="mobileMenu" class="hidden flex-col items-center gap-4 text-black py-4 md:hidden">
+            <div class="flex flex-col items-center gap-3">
                 <a href="#" class="text-gray-500 hover:text-black font-semibold">HOME</a>
                 <a href="#" class="text-gray-500 hover:text-black font-semibold">ABOUT</a>
                 <a href="#" class="text-gray-500 hover:text-black font-semibold">SALONS</a>
@@ -84,18 +84,20 @@
                 <a href="#" class="text-gray-500 hover:text-black font-semibold">CONTACT US</a>
             </div>
 
-            <div class="flex justify-end mr-3">
-                <div class="flex gap-3 ml-5 h-9 mt-3">
+            <div class="flex flex-col items-center gap-3 mt-3">
+                <div class="flex gap-3">
                     <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm"><i class="fab fa-instagram"></i></a>
                     <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm"><i class="fab fa-twitter"></i></a>
                     <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm"><i class="fab fa-facebook-f"></i></a>
                 </div>
-                <div>
-                    <button class="bg-[#1A1A1A] text-white mt-3 ml-4 px-5 py-2 font-medium">Get App</button>
-                </div>
+                <button class="bg-[#1A1A1A] text-white px-5 py-2 font-medium">Get App</button>
             </div>
         </div>
     </nav>
+
+
+
+
 
     <!-- Navbar End -->
 
@@ -132,9 +134,8 @@
             </div>
         </div>
 
-        
         <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-full md:w-[80%] lg:w-[65%] xl:w-[55%] z-10">
-            <img src="./Images/header/F-png.png" alt="Model Image" class="w-full  h-auto object-contain mx-auto" />
+            <img src="./Images/header/F-png.png" alt="Model Image" class="w-full  h-auto object-contain mx-auto " />
         </div>
 
         <!-- Right Bottom Text -->
@@ -402,102 +403,105 @@
 
     <!-- Testimonial Section Start -->
 
-  <section class="w-full bg-gradient-to-br from-[#FDFDFD] to-[#F0F0F0] py-16 flex flex-col items-center gap-10 px-4">
-  <!-- Heading -->
-  <div class="text-center">
-    <p class="text-[#B16BA3] text-sm tracking-widest uppercase font-[Poppins]">Testimonials</p>
-    <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 font-[Poppins] mt-2">
-      What our Customers says...
-    </h2>
-  </div>
+    <section class="w-full bg-gradient-to-br from-[#FDFDFD] to-[#F0F0F0] py-16 flex flex-col items-center gap-10 px-4">
+        <!-- Heading -->
+        <div class="text-center">
+            <p class="text-[#B16BA3] text-sm tracking-widest uppercase font-[Poppins]">Testimonials</p>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 font-[Poppins] mt-2">
+                What our Customers says...
+            </h2>
+        </div>
 
-  <!-- Testimonials Row -->
-  <div class="flex flex-wrap justify-center gap-8 max-w-7xl w-full">
-    <!-- Card 1 -->
-    <div
-      class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
-      <div class="flex items-center gap-6">
-        <div class="relative w-24 h-24 mt-10 flex-shrink-0">
-          <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
-          <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full"></div>
-          <img src="./Images/testimonials/img1.png" alt="Customer"
-            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
-        </div>
-        <div>
-          <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
-          <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
-          <p class="text-xs opacity-80">New Delhi</p>
-          <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
-          <p class="text-sm mt-2 opacity-90">
-            It is a long established fact that a reader will be distracted by the readable content of a
-            page when looking at its layout.
-          </p>
-        </div>
-      </div>
-      <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
-    </div>
+        <!-- Testimonials Row -->
+        <div class="flex flex-wrap justify-center gap-8 max-w-7xl w-full">
+            <!-- Card 1 -->
+            <div
+                class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
+                <div class="flex items-center gap-6">
+                    <div class="relative w-24 h-24 mt-10 flex-shrink-0">
+                        <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
+                        <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full">
+                        </div>
+                        <img src="./Images/testimonials/img1.png" alt="Customer"
+                            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+                    </div>
+                    <div>
+                        <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
+                        <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
+                        <p class="text-xs opacity-80">New Delhi</p>
+                        <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
+                        <p class="text-sm mt-2 opacity-90">
+                            It is a long established fact that a reader will be distracted by the readable content of a
+                            page when looking at its layout.
+                        </p>
+                    </div>
+                </div>
+                <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
+            </div>
 
-    <!-- Card 2 -->
-    <div
-      class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
-      <div class="flex items-center gap-6">
-        <div class="relative w-24 h-24 mt-10 flex-shrink-0">
-          <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
-          <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full"></div>
-          <img src="./Images/testimonials/img1.png" alt="Customer"
-            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
-        </div>
-        <div>
-          <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
-          <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
-          <p class="text-xs opacity-80">New Delhi</p>
-          <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
-          <p class="text-sm mt-2 opacity-90">
-            It is a long established fact that a reader will be distracted by the readable content of a
-            page when looking at its layout.
-          </p>
-        </div>
-      </div>
-      <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
-    </div>
+            <!-- Card 2 -->
+            <div
+                class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
+                <div class="flex items-center gap-6">
+                    <div class="relative w-24 h-24 mt-10 flex-shrink-0">
+                        <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
+                        <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full">
+                        </div>
+                        <img src="./Images/testimonials/img1.png" alt="Customer"
+                            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+                    </div>
+                    <div>
+                        <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
+                        <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
+                        <p class="text-xs opacity-80">New Delhi</p>
+                        <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
+                        <p class="text-sm mt-2 opacity-90">
+                            It is a long established fact that a reader will be distracted by the readable content of a
+                            page when looking at its layout.
+                        </p>
+                    </div>
+                </div>
+                <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
+            </div>
 
-    <!-- Card 3 -->
-    <div
-      class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
-      <div class="flex items-center gap-6">
-        <div class="relative w-24 h-24 mt-10 flex-shrink-0">
-          <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
-          <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full"></div>
-          <img src="./Images/testimonials/img1.png" alt="Customer"
-            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+            <!-- Card 3 -->
+            <div
+                class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
+                <div class="flex items-center gap-6">
+                    <div class="relative w-24 h-24 mt-10 flex-shrink-0">
+                        <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
+                        <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full">
+                        </div>
+                        <img src="./Images/testimonials/img1.png" alt="Customer"
+                            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+                    </div>
+                    <div>
+                        <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
+                        <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
+                        <p class="text-xs opacity-80">New Delhi</p>
+                        <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
+                        <p class="text-sm mt-2 opacity-90">
+                            It is a long established fact that a reader will be distracted by the readable content of a
+                            page when looking at its layout.
+                        </p>
+                    </div>
+                </div>
+                <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
+            </div>
         </div>
-        <div>
-          <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
-          <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
-          <p class="text-xs opacity-80">New Delhi</p>
-          <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
-          <p class="text-sm mt-2 opacity-90">
-            It is a long established fact that a reader will be distracted by the readable content of a
-            page when looking at its layout.
-          </p>
-        </div>
-      </div>
-      <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
-    </div>
-  </div>
 
-  <!-- Buttons (Always Below Cards) -->
-  <div class="flex items-center justify-center gap-4 mt-10 w-full">
-    <button
-      class="w-10 h-10 bg-white rounded-full shadow flex items-center justify-center hover:bg-gray-100 transition">
-      <i class="fa-solid fa-chevron-left text-[#A32056]"></i>
-    </button>
-    <button
-      class="w-10 h-10 bg-[#A32056] rounded-full shadow flex items-center justify-center hover:bg-[#8c1c4a] transition">
-      <i class="fa-solid fa-chevron-right text-white"></i>
-    </button>
-  </div>
-</section>
+        <!-- Buttons (Always Below Cards) -->
+        <div class="flex items-center justify-center gap-4 mt-10 w-full">
+            <button
+                class="w-10 h-10 bg-white rounded-full shadow flex items-center justify-center hover:bg-gray-100 transition">
+                <i class="fa-solid fa-chevron-left text-[#A32056]"></i>
+            </button>
+            <button
+                class="w-10 h-10 bg-[#A32056] rounded-full shadow flex items-center justify-center hover:bg-[#8c1c4a] transition">
+                <i class="fa-solid fa-chevron-right text-white"></i>
+            </button>
+        </div>
+    </section>
 
     <!-- Testimonial section End -->
 
@@ -656,6 +660,18 @@
 
         menuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+        });
+
+
+
+        // Sticky Navbar Effect on Scroll
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('fixed', 'top-0', 'left-0', 'w-full', 'shadow-md', 'z-50');
+            } else {
+                navbar.classList.remove('fixed', 'top-0', 'left-0', 'w-full', 'shadow-md', 'z-50');
+            }
         });
     </script>
 </body>
