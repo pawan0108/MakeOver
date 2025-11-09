@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeover Studio</title>
+    <!-- font -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- Poppins Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Taiwind CSS CDN link -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-gray-800">
+    <!-- Header Section Start -->
+
+    <!-- Promo Banner Start-->
+    <div
+        class="flex justify-center items-center gap-2 py-3 px-6 bg-[#942A59] text-white text-center text-sm sm:text-base z-[2] w-full relative">
+        <span class="text-lg">✨</span>
+        <p class="font-medium">Enjoy New Customer 20% Off on Your First Facial Service</p>
+        <span class="text-lg">✨</span>
+    </div>
+
+    <!-- Promo Banner End  -->
+
+    <!-- Navbar Start-->
+    <nav class="w-full bg-white text-black container mx-auto">
+        <div class="max-w-[1140px] mx-auto flex justify-between items-center px-6 md:px-2 lg:px-6 py-3">
+            <!-- Logo -->
+            <h1 class="text-2xl font-extrabold text-black-900">LoGo</span></h1>
+
+            <!-- Menu for Desktop -->
+            <ul class="hidden md:flex items-center gap-6 md:gap-4 ">
+                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer">HOME</li>
+                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer">ABOUT</li>
+                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer flex items-center gap-1">
+                    SALONS <span class="text-xs">▼</span>
+                </li>
+                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer flex items-center gap-1">
+                    SERVICES <span class="text-xs">▼</span>
+                </li>
+                <li class="text-gray-400 hover:text-black font-semibold cursor-pointer">CONTACT US</li>
+            </ul>
+
+            <!-- Social Icons + Get App Button -->
+            <div class="hidden md:flex items-center gap-3 ">
+                <div class="flex gap-2">
+                    <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm hover:opacity-80">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm hover:opacity-80">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm hover:opacity-80">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+                <button class="bg-[#1A1A1A] text-white px-5 py-2 font-medium">Get App</button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-2xl text-gray-200">
+                ☰
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden flex-col  items-center gap-4 text-black py-4 md:hidden">
+            <div class="flex justify-evenly">
+                <a href="#" class="text-gray-500 hover:text-black font-semibold">HOME</a>
+                <a href="#" class="text-gray-500 hover:text-black font-semibold">ABOUT</a>
+                <a href="#" class="text-gray-500 hover:text-black font-semibold">SALONS</a>
+                <a href="#" class="text-gray-500 hover:text-black font-semibold">SERVICES</a>
+                <a href="#" class="text-gray-500 hover:text-black font-semibold">CONTACT US</a>
+            </div>
+
+            <div class="flex justify-end mr-3">
+                <div class="flex gap-3 ml-5 h-9 mt-3">
+                    <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="bg-[#F6E8DB] p-2 text-black rounded-sm"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <div>
+                    <button class="bg-[#1A1A1A] text-white mt-3 ml-4 px-5 py-2 font-medium">Get App</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Navbar End -->
+
+    <!-- Model Section Start  -->
+
+    <section
+        class="relative w-full min-h-[500px] bg-[radial-gradient(40.94%_76.43%_at_50%_35%,#E05A8E_0%,#A72155_100%)] overflow-hidden flex items-center justify-center px-6 md:px-12 sm:h-[560px]">
+
+        <!-- Logo -->
+        <div class="absolute top-6 left-6 z-20">
+            <img src="./Images/header/logo.png" alt="Makeover Logo" class="w-24 md:w-32 object-contain">
+        </div>
+
+        <!-- Left Content -->
+        <div class="relative z-20 w-full max-w-7xl flex flex-col md:flex-row items-center justify-between">
+
+            <!-- Text -->
+            <div class="text-white max-w-md text-center md:text-left md:ml-6 mt-10">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+                    Make Your Nails <br class="hidden md:block" /> Look Gorgeous!
+                </h1>
+                <p class="text-sm md:text-base text-white/80 mb-6">
+                    Transform your nails into stunning works of art with our expert nail services and sophisticated
+                    manicure.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <button class="bg-black text-white px-6 py-3 rounded-md hover:bg-white hover:text-black transition">
+                        View Services
+                    </button>
+                    <button class="border border-white px-6 py-3 rounded-md hover:bg-white hover:text-black transition">
+                        Download App
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-full md:w-[80%] lg:w-[65%] xl:w-[55%] z-10">
+            <img src="./Images/header/F-png.png" alt="Model Image" class="w-full  h-auto object-contain mx-auto" />
+        </div>
+
+        <!-- Right Bottom Text -->
+        <div
+            class="absolute bottom-8 right-6 md:right-12 text-white text-3xl md:text-5xl lg:text-5xl font-extrabold text-right leading-tight z-20">
+            <span class="block">DISCOVER</span>
+            <span class="block">THE UNSEEN POWER</span>
+        </div>
+    </section>
+
+    <!-- Model Section End  -->
+
+    <!-- Header Section End -->
+
+    <!-- Hero section start  -->
+
+    <section
+        class="w-full max-w-[1140px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6 px-6 py-10 my-10 container mx-auto">
+        <!-- Left Side: Heading -->
+        <div class="text-center md:text-left flex-1">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+                Unleashing Creativity:<br />
+                <span class="font-extrabold italic">A Nail Art Haven</span>
+            </h2>
+        </div>
+
+        <!-- Right Side Description -->
+        <div class="flex-1 text-center md:text-left text-gray-600 text-base md:text-lg leading-relaxed">
+            <p>
+                Enter our vibrant and inspiring space, designed to your imagination and awaken your artistic spirit.
+                Feel the energy and passion that radiates from our skilled nail artists, who are dedicated to turning
+                your nail dreams into reality.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="w-full max-w-[1008px] mx-auto px-4 py-10 container mx-auto">
+        <div class="flex flex-col lg:flex-row gap-6">
+
+            <!-- Left Large Image -->
+            <div class="flex-1">
+                <div class="h-full overflow-hidden rounded-2xl">
+                    <img src="./Images/hero-section/img1.jpg" alt="Image 1"
+                        class="w-full h-full md:h-[800px] sm:h-[500px] lg:h-[600px] object-cover rounded-2xl mx-auto" />
+                </div>
+            </div>
+
+            <!-- Right Side Grid -->
+            <div class="flex-1 grid grid-cols-2 grid-rows-2 gap-6 relative">
+                <div class="overflow-hidden rounded-2xl ">
+                    <img src="./Images/hero-section/img2.jpg" alt="Image 2"
+                        class="w-full h-full object-cover rounded-2xl md:w-[450px]  sm:w-[400px] mx-auto" />
+                </div>
+                <div class="overflow-hidden rounded-2xl ">
+                    <img src="./Images/hero-section/img3.jpg" alt="Image 3"
+                        class="w-full h-full object-cover rounded-2xl md:w-[450px] sm:w-[400px] mx-auto" />
+                </div>
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./Images/hero-section/img4.png" alt="Image 4"
+                        class="w-full h-full object-cover rounded-2xl md:w-[450px] sm:w-[400px] mx-auto" />
+                </div>
+                <div class="overflow-hidden rounded-2xl">
+                    <img src="./Images/hero-section/img5.png" alt="Image 5"
+                        class="w-full h-full object-cover rounded-2xl md:w-[450px] sm:w-[400px] mx-auto" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Services Start -->
+
+    <section class="w-full px-4 sm:px-6 md:px-6 bg-white py-8 flex flex-col items-center gap-10">
+        <!-- Heading -->
+        <div class="text-center">
+            <p class="text-gray-700 text-base sm:text-lg font-medium">On Demand</p>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mt-2 font-[Poppins]">
+                Top Services
+            </h2>
+        </div>
+
+        <!-- Services Grid -->
+        <div
+            class="grid grid-cols-1 sm:grid-cols-2  lg:grid-cols-4 xl:grid-cols-5 gap-6 sm:gap-8 md:gap-5   max-w-7xl w-full place-items-center">
+
+            <!-- Card 1 -->
+            <div class="flex flex-col items-center">
+                <div class="w-full aspect-[4/5] overflow-hidden rounded-lg">
+                    <img src="./Images/top-services/img1.jpg" alt="Men Facial"
+                        class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                </div>
+                <h3 class="mt-4 text-lg sm:text-xl font-extrabold text-gray-900 font-[Poppins]">
+                    Men Facial
+                </h3>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flex flex-col items-center">
+                <div class="w-full aspect-[4/5] overflow-hidden rounded-lg">
+                    <img src="./Images/top-services/img2.png" alt="Nails Design"
+                        class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                </div>
+                <h3 class="mt-4 text-lg sm:text-xl font-extrabold text-gray-900 font-[Poppins]">
+                    Nails Design
+                </h3>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flex flex-col items-center">
+                <div class="w-full aspect-[4/5] overflow-hidden rounded-lg">
+                    <img src="./Images/top-services/img3.jpg" alt="Hair"
+                        class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                </div>
+                <h3 class="mt-4 text-lg sm:text-xl font-extrabold text-gray-900 font-[Poppins]">
+                    Hair
+                </h3>
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="flex flex-col items-center">
+                <div class="w-full aspect-[4/5] overflow-hidden rounded-lg">
+                    <img src="./Images/top-services/img4.jpg" alt="Pre Bridal"
+                        class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                </div>
+                <h3 class="mt-4 text-lg sm:text-xl font-extrabold text-gray-900 font-[Poppins]">
+                    Pre Bridal
+                </h3>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="flex flex-col items-center">
+                <div class="w-full aspect-[4/5] overflow-hidden rounded-lg">
+                    <img src="./Images/top-services/img5.jpg" alt="Hair"
+                        class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                </div>
+                <h3 class="mt-4 text-lg sm:text-xl font-extrabold text-gray-900 font-[Poppins]">
+                    Hair
+                </h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Services End -->
+
+    <!-- Hero section End  -->
+
+    <!-- Choose Us section Start -->
+
+    <section class="w-full bg-white py-8 px-4 flex flex-col items-center gap-12 font-[Poppins] container mx-auto">
+        <!-- Heading -->
+        <div class="text-center max-w-2xl">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900">
+                Why Choose <span class="italic">Us</span>
+            </h2>
+            <p class="text-gray-500 mt-3 text-base sm:text-lg">
+                we understand that when it comes to nail art, you have many options to choose from.
+            </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-5xl  container mx-auto">
+
+            <!-- Left Column -->
+            <div class="flex flex-col gap-6">
+                <div
+                    class="bg-[#FCF8EF] p-8 rounded-lg flex flex-col gap-4 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="w-12 h-12 bg-black flex items-center justify-center rounded-md">
+                        <i class="fa-solid fa-sun text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-semibold text-gray-900">Years of Experience</h3>
+                    <p class="text-gray-600 text-sm sm:text-base">We bring a wealth of experience to the world of nail
+                        art.</p>
+                    <a href="#" class="text-black text-sm flex items-center gap-1 hover:underline">READ MORE
+                        <span>→</span></a>
+                </div>
+
+                <div
+                    class="bg-[#FCF8EF] p-8 rounded-lg flex flex-col gap-4 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="w-12 h-12 bg-black flex items-center justify-center rounded-md">
+                        <i class="fa-solid fa-users text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-semibold text-gray-900">Experienced Staff</h3>
+                    <p class="text-gray-600 text-sm sm:text-base">Our experienced staff members have honed their skills
+                        for nail care.</p>
+                    <a href="#" class="text-black text-sm flex items-center gap-1 hover:underline">READ MORE
+                        <span>→</span></a>
+                </div>
+            </div>
+
+            <!-- Center Column -->
+            <div
+                class="bg-[#FCF8EF] pr-5 pl-5 rounded-lg flex flex-col items-center text-center shadow-sm hover:shadow-md transition-all duration-300 min-h-[500px]">
+                <h3 class="text-2xl pt-10 sm:text-3xl font-bold text-gray-900 mb-2 md:mt-5">Let’s Book Now!</h3>
+                <p class="text-gray-600 text-sm sm:text-base mb-5 max-w-sm">
+                    Book your appointment with GlamNails. Join us on a journey of exquisite nail artistry.
+                </p>
+                <button
+                    class="bg-black text-white text-sm sm:text-base px-6 py-3 rounded-md hover:bg-gray-800 transition">
+                    BOOK AN APPOINTMENT
+                </button>
+
+                <!-- Image container — perfectly stuck to bottom -->
+                <div class="w-full mt-auto max-w-[250px] ">
+                    <img src="./Images/choose-us/img1.png" alt="Hand Image" class="w-full h-full object-contain" />
+                </div>
+            </div>
+
+
+            <!-- Right Column -->
+            <div class="flex flex-col gap-6">
+                <div
+                    class="bg-[#FCF8EF] p-8 rounded-lg flex flex-col gap-4 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="w-12 h-12 bg-black flex items-center justify-center rounded-md">
+                        <i class="fa-solid fa-award text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-semibold text-gray-900">Best Quality</h3>
+                    <p class="text-gray-600 text-sm sm:text-base">You'll notice our unwavering commitment to quality of
+                        our service.</p>
+                    <a href="#" class="text-black text-sm flex items-center gap-1 hover:underline">READ MORE
+                        <span>→</span></a>
+                </div>
+
+                <div
+                    class="bg-[#FCF8EF] p-8 rounded-lg flex flex-col gap-4 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="w-12 h-12 bg-black flex items-center justify-center rounded-md">
+                        <i class="fa-solid fa-brush text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-semibold text-gray-900">Trend Awareness</h3>
+                    <p class="text-gray-600 text-sm sm:text-base">We stay up-to-date with nail art trends and
+                        techniques.</p>
+                    <a href="#" class="text-black text-sm flex items-center gap-1 hover:underline">READ MORE
+                        <span>→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Choose us Section end -->
+
+    <!-- Banner section Start -->
+
+    <section
+        class="w-full  flex justify-center items-center py-12 px-4 sm:px-8 md:px-8 font-[Poppins] container mx-auto">
+        <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 md:gap-10 max-w-6xl">
+            <!-- Men's Card -->
+            <div class="relative w-full sm:w-1/2 overflow-hidden rounded-2xl shadow-lg group">
+                <img src="./Images/banner/img1.jpg" alt="Men’s grooming"
+                    class="w-full h-[400px] sm:h-[500px] object-cover transition-transform duration-500 group-hover:scale-105" />
+                <div class="absolute inset-0 bg-black/30 rounded-2xl"></div>
+                <h2 class="absolute bottom-6 left-6 text-white text-3xl font-bold drop-shadow-lg">Men’s</h2>
+            </div>
+
+            <!-- Women's Card -->
+            <div class="relative w-full sm:w-1/2 overflow-hidden rounded-2xl shadow-lg group">
+                <img src="./Images/banner/img2.jpg" alt="Women’s grooming"
+                    class="w-full h-[400px] sm:h-[500px] object-cover transition-transform duration-500 group-hover:scale-105" />
+                <div class="absolute inset-0 bg-black/30 rounded-2xl"></div>
+                <h2 class="absolute bottom-6 left-6 text-white text-3xl font-bold drop-shadow-lg">Women</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section End -->
+
+    <!-- Testimonial Section Start -->
+
+  <section class="w-full bg-gradient-to-br from-[#FDFDFD] to-[#F0F0F0] py-16 flex flex-col items-center gap-10 px-4">
+  <!-- Heading -->
+  <div class="text-center">
+    <p class="text-[#B16BA3] text-sm tracking-widest uppercase font-[Poppins]">Testimonials</p>
+    <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 font-[Poppins] mt-2">
+      What our Customers says...
+    </h2>
+  </div>
+
+  <!-- Testimonials Row -->
+  <div class="flex flex-wrap justify-center gap-8 max-w-7xl w-full">
+    <!-- Card 1 -->
+    <div
+      class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
+      <div class="flex items-center gap-6">
+        <div class="relative w-24 h-24 mt-10 flex-shrink-0">
+          <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
+          <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full"></div>
+          <img src="./Images/testimonials/img1.png" alt="Customer"
+            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+        </div>
+        <div>
+          <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
+          <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
+          <p class="text-xs opacity-80">New Delhi</p>
+          <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
+          <p class="text-sm mt-2 opacity-90">
+            It is a long established fact that a reader will be distracted by the readable content of a
+            page when looking at its layout.
+          </p>
+        </div>
+      </div>
+      <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div
+      class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
+      <div class="flex items-center gap-6">
+        <div class="relative w-24 h-24 mt-10 flex-shrink-0">
+          <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
+          <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full"></div>
+          <img src="./Images/testimonials/img1.png" alt="Customer"
+            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+        </div>
+        <div>
+          <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
+          <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
+          <p class="text-xs opacity-80">New Delhi</p>
+          <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
+          <p class="text-sm mt-2 opacity-90">
+            It is a long established fact that a reader will be distracted by the readable content of a
+            page when looking at its layout.
+          </p>
+        </div>
+      </div>
+      <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div
+      class="bg-[#A32056] text-white rounded-3xl p-8 w-full sm:w-[45%] lg:w-[30%] relative overflow-hidden flex flex-col justify-between">
+      <div class="flex items-center gap-6">
+        <div class="relative w-24 h-24 mt-10 flex-shrink-0">
+          <div class="absolute left-[-22px] bottom-10 w-[20px] h-[80px] bg-white rounded-full"></div>
+          <div class="absolute top-[-24px] left-[2px] bottom-0 w-[20px] h-[130px] bg-white rounded-full"></div>
+          <img src="./Images/testimonials/img1.png" alt="Customer"
+            class="w-24 h-24 rounded-full object-cover border-4 border-white relative z-10" />
+        </div>
+        <div>
+          <span class="text-6xl ml-[-20px] font-serif leading-none">“</span>
+          <h3 class="text-lg mt-[-20px] font-semibold leading-tight">Leslie Alexander</h3>
+          <p class="text-xs opacity-80">New Delhi</p>
+          <h4 class="text-lg font-semibold italic mt-2">Neque porro quisquam est qui dolum</h4>
+          <p class="text-sm mt-2 opacity-90">
+            It is a long established fact that a reader will be distracted by the readable content of a
+            page when looking at its layout.
+          </p>
+        </div>
+      </div>
+      <p class="text-right text-6xl font-serif leading-none mt-[-10px]">”</p>
+    </div>
+  </div>
+
+  <!-- Buttons (Always Below Cards) -->
+  <div class="flex items-center justify-center gap-4 mt-10 w-full">
+    <button
+      class="w-10 h-10 bg-white rounded-full shadow flex items-center justify-center hover:bg-gray-100 transition">
+      <i class="fa-solid fa-chevron-left text-[#A32056]"></i>
+    </button>
+    <button
+      class="w-10 h-10 bg-[#A32056] rounded-full shadow flex items-center justify-center hover:bg-[#8c1c4a] transition">
+      <i class="fa-solid fa-chevron-right text-white"></i>
+    </button>
+  </div>
+</section>
+
+    <!-- Testimonial section End -->
+
+    <!-- Download App Section Start -->
+
+    <section
+        class="w-full flex flex-col-reverse lg:flex-row items-center justify-between px-6 md:px-12 lg:px-20 py-16 bg-white overflow-hidden container mx-auto">
+        <!-- Left Content -->
+        <div class="flex flex-col gap-6 max-w-xl text-center lg:text-left mt-10 lg:mt-0 ml-0 ">
+            <p class="text-gray-500 text-sm font-[Poppins]">
+                With Salon, you can be sure your Fashion and style are matched
+            </p>
+
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 font-[Poppins] leading-tight">
+                10% Off On First Service <br />
+                <span class="block mt-1">Book Noww</span>
+            </h2>
+
+            <div class="flex flex-col gap-4 mt-4">
+                <!-- Feature 1 -->
+                <div class="flex items-start gap-3 justify-center lg:justify-start">
+                    <div class="w-5 h-5 flex items-center justify-center bg-blue-600 rounded-full mt-1 shrink-0">
+                        <i class="fa-solid fa-check text-white text-sm"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-left text-gray-900 font-[Poppins]">
+                            In House or At Salon
+                        </h4>
+                        <p class="text-gray-500 text-sm font-[Poppins]">
+                            Can Book Services Easily As Well As Anywhere
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="flex items-start gap-3 justify-center lg:justify-start">
+                    <div class="w-5 h-5 flex items-center justify-center bg-blue-600 rounded-full mt-1 shrink-0">
+                        <i class="fa-solid fa-check text-white text-sm"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-left text-gray-900 font-[Poppins]">
+                            Both for Men & Women
+                        </h4>
+                        <p class="text-gray-500 text-sm font-[Poppins]">
+                            Secure And Satisfy Service By Salon Group!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- App Buttons -->
+            <div class="flex items-center justify-center lg:justify-start gap-4 mt-6">
+                <img src="./Images/download-app-store/img1.png" alt="Google Play" class="h-12 w-auto cursor-pointer" />
+                <img src="./Images/download-app-store/img2.png" alt="App Store" class="h-12 w-auto cursor-pointer" />
+            </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="flex justify-center items-center w-full lg:w-[50%] relative">
+            <img src="./Images/download-app-store/img7.png" alt="Mobile App"
+                class="w-[70%] sm:w-[60%] md:w-[55%] lg:w-[80%] xl:w-[70%] object-contain " />
+        </div>
+    </section>
+
+    <!-- Download App Section End -->
+
+    <!-- Contact us Section Start -->
+
+    <section class="bg-black w-full py-5 flex flex-col items-center justify-center text-center px-4">
+        <p class="text-white text-base md:text-lg tracking-wide">
+            Don’t Know Which Style Or Service To Choose?
+        </p>
+        <h2 class="text-white font-semibold text-2xl md:text-3xl mt-3">
+            Call Us (+91) 000-0000
+        </h2>
+    </section>
+
+    <!-- Contact us section end -->
+
+    <!-- footer section Start -->
+
+    <footer class="bg-white text-gray-800 w-full flex flex-col items-center px-6 md:px-16 lg:px-28 py-10 gap-10">
+        <!-- Top Section -->
+        <div class="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+            <!-- Logo Section -->
+            <div>
+                <h2 class="text-2xl font-bold mb-4">Logo</h2>
+                <p class="text-gray-500 mb-4">
+                    Lorem ipsum dolor sit amet consectetur. Enim nulla suscipit leo integer bibendum ultrices. Nulla sed
+                    arcu amet montes tellus sit sem quis.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-500 hover:text-gray-700"><i class="fab fa-facebook text-2xl"></i></a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700"><i class="fab fa-twitter text-2xl"></i></a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700"><i class="fab fa-instagram text-2xl"></i></a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700"><i class="fab fa-youtube text-2xl"></i></a>
+                </div>
+            </div>
+
+            <!-- Salon Section -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4">Salon</h3>
+                <ul class="space-y-2 text-gray-900">
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">In House</a></li>
+                    <li><a href="#">At Store</a></li>
+                </ul>
+            </div>
+
+            <!-- Useful Links -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4">Useful Links</h3>
+                <ul class="space-y-2 text-gray-900">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Service</a></li>
+                    <li><a href="#">Why Choose Us</a></li>
+                    <li><a href="#">F.A.Q</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Section -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4">Contact</h3>
+                <ul class="space-y-3 text-gray-900">
+                    <li class="flex items-center gap-2">
+                        <a href="#"><i class="fas fa-phone-alt"></i></a> (999) 000-0000
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <a href="#"><i class="fas fa-envelope"></i></a> @gmail.com
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <a href="#">
+                            <i class="fas fa-map-marker-alt mt-1"></i>
+                        </a>
+                        43 W. Wellington Road Fairhope, AL 36532
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom Copyright -->
+        <div class="border-t border-gray-300 w-full pt-4 text-center text-gray-500 text-sm">
+            © Copyright Salon Services 2025
+        </div>
+    </footer>
+
+
+    <!-- Footer section end -->
+
+    <!-- Mobile menu toggle script -->
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
